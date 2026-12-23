@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component>
+    <name>org.freedesktop.IBus.GoogleIndicInput</name>
+    <description>inputTool phonetic transliteration for Indic languages</description>
+    <exec>/usr/bin/python3 /home/sabed/inputTool/indic_ibus_engine.py --ibus</exec>
+    <version>1.0.0</version>
+    <author>inputTool</author>
+    <license>MIT</license>
+    <homepage>https://inputtools.google.com</homepage>
+    <textdomain>google-indic-input</textdomain>
+    <engines>
+        <engine>
+            <name>google-indic-as</name>
+            <language>as</language>
+            <license>MIT</license>
+            <author>inputTool</author>
+            <layout>us</layout>
+            <longname>Assamese (inputTool)</longname>
+            <description>inputTool phonetic transliteration for Assamese (অসমীয়া)</description>
+            <icon>ibus-keyboard</icon>
+            <symbol>অ</symbol>
+            <rank>90</rank>
+        </engine>
+        <engine>
+            <name>google-indic-bn</name>
+            <language>bn</language>
+            <license>MIT</license>
+            <author>inputTool</author>
+            <layout>us</layout>
+            <longname>Bengali (inputTool)</longname>
+            <description>inputTool phonetic transliteration for Bengali (বাংলা)</description>
+            <icon>ibus-keyboard</icon>
+            <symbol>বা</symbol>
+            <rank>90</rank>
+        </engine>
+        <engine>
+            <name>google-indic-hi</name>
+            <language>hi</language>
+            <license>MIT</license>
+            <author>inputTool</author>
+            <layout>us</layout>
+            <longname>Hindi (inputTool)</longname>
+            <description>inputTool phonetic transliteration for Hindi (हिन्दी)</description>
+            <icon>ibus-keyboard</icon>
+            <symbol>हि</symbol>
+            <rank>90</rank>
+        </engine>
+    </engines>
+</component>

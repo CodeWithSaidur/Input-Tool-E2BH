@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=inputTool
+GenericName=Indic Phonetic Input Tool
+Comment=Phonetic Assamese, Bengali, and Hindi typing for Ubuntu (IBus)
+Exec=/usr/bin/inputtool
+Icon=inputtool
+Terminal=false
+Categories=Utility;
+Keywords=inputTool;Assamese;Bengali;Hindi;Indic;Phonetic;IBus;
+StartupNotify=true
